@@ -1,0 +1,179 @@
+{
+  "malls": [
+    {
+      "id_mall": 1,
+      "name": "Centro Comercial Sambil",
+      "address": "Av. Libertador"
+    }
+  ],
+  "stores": [
+    {
+      "id_store": 1,
+      "id_mall": 1,
+      "number_store": "Lote 24",
+      "number_customer": "CUST-001",
+      "phone": "+584141234567",
+      "name_contact": "Juan Pérez"
+    }
+  ],
+  "delivery_notes": [
+    {
+      "delivery_id": 1,
+      "id_store": 1,
+      "date_delivery": "2026-06-22T10:00:00Z",
+      "status": "Pendiente",
+      "nombre_vendido": null
+    }
+  ],
+  "bags": [
+    {
+      "bag_id": 1,
+      "code_bar": "750123456789",
+      "model_name": "Bolso Ejecutivo Elegant",
+      "investment_cost": 25500,
+      "sale_price": 45000
+    },
+    {
+      "id": "1782248070103",
+      "bag_id": 1782248070103,
+      "code_bar": "878416110354",
+      "model_name": "RDA Lona Impermebale",
+      "investment_cost": 30000,
+      "sale_price": 80000,
+      "image_url": "https://res.cloudinary.com/dbfp7cya7/image/upload/v1782248072/kaapr2mlbnfbzrkywigd.png"
+    },
+    {
+      "id": "1782250541267",
+      "bag_id": 1782250541267,
+      "code_bar": "375620457778",
+      "model_name": "testing",
+      "investment_cost": 20,
+      "sale_price": 50,
+      "image_url": "https://res.cloudinary.com/dbfp7cya7/image/upload/v1782250543/pcomu2jhuxuvwbbv96wn.jpg"
+    },
+    {
+      "id": "1782416579962",
+      "bag_id": 1782416579962,
+      "code_bar": "366310131720",
+      "model_name": "Bolso",
+      "investment_cost": 20,
+      "sale_price": 50,
+      "image_url": "https://res.cloudinary.com/dbfp7cya7/image/upload/v1782416582/qpryk1to1biynxtxm1ph.png"
+    },
+    {
+      "id": "1782419643839",
+      "bag_id": 1782419643839,
+      "code_bar": "682960952128",
+      "model_name": "testiiing",
+      "investment_cost": 20,
+      "sale_price": 40,
+      "image_url": "https://res.cloudinary.com/dbfp7cya7/image/upload/v1782419648/xvnezmnmf5mjjzp6qxnf.jpg",
+      "status": "Eliminado"
+    }
+  ],
+  "delivery_details": [
+    {
+      "detail_id": 1,
+      "id_entrega": 1,
+      "id_bolso": 1,
+      "delivered_quantity": 10,
+      "cantidad_vendida": 0,
+      "cantidad_devuelta": 0
+    }
+  ],
+  "physical_inventory": [
+    {
+      "id_inventory": 1,
+      "bag_id": 1,
+      "stock_en_almacen": 50,
+      "dinero_invertido_total": 1275000
+    },
+    {
+      "id": "1782248070103",
+      "id_inventory": 1782248070103,
+      "bag_id": 1782248070103,
+      "stock_en_almacen": 90,
+      "dinero_invertido_total": 2700000
+    },
+    {
+      "id": "1782250541267",
+      "id_inventory": 1782250541267,
+      "bag_id": 1782250541267,
+      "stock_inicial": 50,
+      "stock_en_almacen": 50,
+      "dinero_invertido_total": 1000
+    },
+    {
+      "id": "1782416579962",
+      "id_inventory": 1782416579962,
+      "bag_id": 1782416579962,
+      "stock_inicial": 50,
+      "stock_en_almacen": 50,
+      "dinero_invertido_total": 1000
+    },
+    {
+      "id": "1782419643839",
+      "id_inventory": 1782419643839,
+      "bag_id": 1782419643839,
+      "stock_inicial": 20,
+      "stock_en_almacen": 20,
+      "dinero_invertido_total": 400,
+      "status": "Eliminado"
+    }
+  ],
+  "roles": [
+    {
+      "role_id": 1,
+      "role": "Admin"
+    },
+    {
+      "role_id": 2,
+      "role": "Employee"
+    }
+  ],
+  "users": [
+    {
+      "id": 2,
+      "id_user": 2,
+      "cedula": "V30616970",
+      "name": "Maria Muñoz",
+      "mail": "marialemunoz37@gmail.com",
+      "phone": "+584147132764",
+      "id_rol": 2,
+      "status": "Activo",
+      "password_hash": "$2b$12$simulado_bWFyaWExMj..."
+    },
+    {
+      "id": 3,
+      "id_user": 3,
+      "cedula": "V14984027",
+      "name": "Carlos ",
+      "mail": "admin123@gmail.com",
+      "phone": "+584147187038",
+      "id_rol": 1,
+      "status": "Activo",
+      "password_hash": "$2b$12$simulado_YWRtaW4xMj...",
+      "lastname": "Mendoza"
+    },
+    {
+      "id": 4,
+      "id_user": 4,
+      "cedula": "V30492032",
+      "name": "Diego Altamiranda",
+      "mail": "diegoaltamiranda22@gmail.com",
+      "phone": "+584247028764",
+      "id_rol": 2,
+      "status": "Activo",
+      "password_hash": "$2b$12$simulado_ZGllZ28xMj..."
+    }
+  ],
+  "invoices": [
+    {
+      "id_invoices": 1,
+      "id_entrega": 1,
+      "id_user": 1,
+      "date_billing": "2026-06-22T11:30:00Z",
+      "amount_total": 450
+    }
+  ]
+}

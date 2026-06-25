@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunksistema_romel=self.webpackChunksistema_romel||[]).push([[690],{7690(e,s,t){t.r(s),t.d(s,{default:()=>i});t(5043);var a=t(579);const i=()=>(0,a.jsx)("div",{children:"Contenido"})}}]);
+//# sourceMappingURL=690.628c67e7.chunk.js.map

@@ -1,0 +1,88 @@
+@use "@coreui/coreui/scss/coreui" as * with ( 
+  $enable-deprecation-messages: false,
+
+  // 🎨 CONFIGURACIÓN DE COLORES PROFESIONAL Y MODERNO
+
+  // 1. Colores Base del Tema
+  $primary: #5856d6,             // Púrpura moderno para botones principales y focos
+  $body-bg: #f8f9fa,             // Fondo general grisáceo muy claro, limpio y plano
+
+  // 2. Personalización de la Barra Lateral (Sidebar)
+  $sidebar-bg: #1b3a6b,          // Azul marino profundo profesional (fiel a tu diseño)
+  $sidebar-color: #b1b7c1,       // Texto gris claro sutil en estado normal
+  
+  // Elementos interactivos de la barra lateral
+  $sidebar-nav-link-color: #e4e6ef,
+  $sidebar-nav-link-hover-color: #ffffff,
+  $sidebar-nav-link-hover-bg: rgba(255, 255, 255, 0.08), // Brillo sutil al pasar el mouse
+  
+  // Elemento Activo (El módulo donde se encuentra el usuario, ej: "Usuarios")
+  $sidebar-nav-link-active-color: #ffffff,
+  $sidebar-nav-link-active-bg: rgba(255, 255, 255, 0.15), // Fondo destacado pero integrado
+);
+
+@use "@coreui/chartjs/scss/coreui-chartjs";
+@use "vendors/simplebar";
+
+body {
+  background-color: var(--cui-body-bg); // Cambiado a body-bg para un tono más limpio y consistente
+}
+
+.wrapper {
+  width: 100%;
+  padding-inline: var(--cui-sidebar-occupy-start, 0) var(--cui-sidebar-occupy-end, 0);
+  will-change: auto;
+  @include transition(padding .15s);
+}
+
+.header > .container-fluid,
+.sidebar-header {
+  min-height: calc(4rem + 1px); // stylelint-disable-line function-disallowed-list
+}
+
+// 🏷️ Estilo extra para el logo/marca en el header de la barra lateral si es necesario
+.sidebar-brand-full {
+  margin-left: 3px;
+}
+
+.sidebar-header {
+  .nav-underline-border {
+    --cui-nav-underline-border-link-padding-x: 1rem;
+    --cui-nav-underline-border-gap: 0;
+  }
+
+  .nav-link {
+    display: flex;
+    align-items: center;
+    min-height: calc(4rem + 1px); // stylelint-disable-line function-disallowed-list
+  }
+}
+
+.sidebar-toggler {
+  margin-inline-start: auto;
+}
+
+.sidebar-narrow,
+.sidebar-narrow-unfoldable:not(:hover) {
+  .sidebar-toggler {
+    margin-inline-end: auto;
+  }
+}
+
+.header > .container-fluid + .container-fluid {
+  min-height: 3rem;
+}
+
+.footer {
+  min-height: calc(3rem + 1px); // stylelint-disable-line function-disallowed-list
+}
+
+@include color-mode(dark) {
+  body {
+    background-color: var(--cui-dark-bg-subtle);
+  }
+
+  .footer {
+    --cui-footer-bg: var(--cui-body-bg);
+  }
+}
