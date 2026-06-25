@@ -6,6 +6,7 @@ import {
   cilStorage,     // Para Inventario
   cilCart,        // Para Ventas
   cilUser,        // Para Perfil
+  cilBriefcase,       // Para Clientes
 } from '@coreui/icons'
 import { CNavItem } from '@coreui/react'
 
@@ -39,6 +40,12 @@ const _nav = [
     name: 'Perfil',
     to: '/perfil',
     icon: <CIcon icon={cilUser} customClassName="nav-icon" />,
+  },
+   {
+    component: CNavItem,
+    name: 'Clientes',
+    to: '/customer',
+    icon: <CIcon icon={cilBriefcase} customClassName="nav-icon" />,
   },
 ]
 
